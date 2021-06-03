@@ -54,6 +54,7 @@
 
 ## 5. 评估注意力水平的常见方法
 1. 脑电波(EGG)观察法
+![](https://news.mit.edu/sites/default/files/images/inline/images/finalyasaman.gif)
 
 ## 6. 训练注意力水平的常见方法
 
