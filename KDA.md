@@ -4,6 +4,7 @@
 在进入注意力这个主题之前，我们先来欣赏一首黎巴嫩诗人纪·哈·纪伯伦的散文小诗 - 《孩子》，相信通过一首轻盈的小诗，能够勾起我们对孩子成长过程的自我反思。
 
 On Children
+
 Kahlil Gibran - 1883-1931
 
 And a woman who held a babe against her bosom said, Speak to us of Children.
