@@ -9,9 +9,11 @@ Kahlil Gibran - 1883-1931
 And a woman who held a babe against her bosom said, Speak to us of Children.
 
 一位妇人怀抱婴儿，她说，给我们谈谈孩子。
+
      And he said:
 
      他说道
+
 >     Your children are not your children.
 >     你的孩子，其实不是你的孩子。
 >     They are the sons and daughters of Life’s longing for itself.
