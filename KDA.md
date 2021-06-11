@@ -1,5 +1,5 @@
 # 儿童注意力研究
-![儿童注意力](https://i0.wp.com/www.brainpickings.org/wp-content/uploads/2019/03/crescendo010.jpg)
+![儿童注意力](https://assets-eu-01.kc-usercontent.com/bcd02f72-b50c-0179-8b4b-5e44f5340bd4/09ad96de-f20c-4afd-92f8-6400d3cebd19/favourite-childrens-poems-header-min.jpg?w=728&h=410)
 ## 0. 关于孩子
 On Children
 Kahlil Gibran - 1883-1931
