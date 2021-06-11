@@ -1,5 +1,5 @@
 # 儿童注意力研究
-![儿童注意力](https://pics1.baidu.com/feed/5bafa40f4bfbfbed3857e548f7ee1c31afc31fa5.jpeg?token=6f2b40b748d561ca46a4895a6877e099&s=EDBB31D756E37EA0022C98E60300D073)
+![儿童注意力](https://i0.wp.com/www.brainpickings.org/wp-content/uploads/2019/03/crescendo010.jpg)
 ## 1. 什么是注意和注意力
 注意，是人的神经系统对客观刺激引起的一种反应。注意是心理活动对一定事物的指向和集中。由于这种指向和集中，人才能够清晰地反映现实中的一定的事物。
 注意有无意注意和有意注意之分，前者是指没有预定目的，不需要意志努力，自然而然发生的，如小孩子看动画片时候的聚精会神；
