@@ -1,6 +1,26 @@
 # 儿童注意力研究
 ![儿童注意力](https://i0.wp.com/www.brainpickings.org/wp-content/uploads/2019/03/crescendo010.jpg)
 ## 0. 关于孩子
+On Children
+Kahlil Gibran - 1883-1931
+
+And a woman who held a babe against her bosom said, Speak to us of Children.
+     And he said:
+     Your children are not your children.
+     They are the sons and daughters of Life’s longing for itself.
+     They come through you but not from you,
+     And though they are with you yet they belong not to you.
+
+     You may give them your love but not your thoughts,
+     For they have their own thoughts.
+     You may house their bodies but not their souls,
+     For their souls dwell in the house of tomorrow, which you cannot visit, not even in your dreams.
+     You may strive to be like them, but seek not to make them like you.
+     For life goes not backward nor tarries with yesterday.
+     You are the bows from which your children as living arrows are sent forth.
+     The archer sees the mark upon the path of the infinite, and He bends you with His might that His arrows may go swift and far.
+     Let your bending in the archer’s hand be for gladness;
+     For even as He loves the arrow that flies, so He loves also the bow that is stable.
 ## 1. 什么是注意和注意力
 注意，是人的神经系统对客观刺激引起的一种反应。注意是心理活动对一定事物的指向和集中。由于这种指向和集中，人才能够清晰地反映现实中的一定的事物。
 注意有无意注意和有意注意之分，前者是指没有预定目的，不需要意志努力，自然而然发生的，如小孩子看动画片时候的聚精会神；
